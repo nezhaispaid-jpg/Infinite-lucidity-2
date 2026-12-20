@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Infinite Lucidity Icon</title>
+</head>
+<body style="background:#111;color:gold;text-align:center;padding:30px;font-family:Arial">
+<h2>Infinite Lucidity</h2>
+<canvas id="icon" width="192" height="192"></canvas>
+<br><br>
+<button onclick="downloadIcon()" style="padding:15px;background:#d4af37;color:black;border:0;border-radius:8px;font-weight:bold">
+Download 192x192 PNG
+</button>
+
+<script>
+const canvas = document.getElementById("icon");
+const ctx = canvas.getContext("2d");
+
+// Black background
+ctx.fillStyle = "#090909";
+ctx.fillRect(0,0,192,192);
+
+// Gold infinity symbol
+const gold = ctx.createLinearGradient(30,40,160,150);
+gold.addColorStop(0,"#fff1a8");
+gold.addColorStop(0.5,"#d4af37");
+gold.addColorStop(1,"#a87512");
+
+ctx.strokeStyle = gold;
+ctx.lineWidth = 10;
+ctx.lineCap = "round";
+ctx.shadowColor = "#d4af37";
+ctx.shadowBlur = 14;
+
+ctx.beginPath();
+ctx.moveTo(96,96);
+ctx.bezierCurveTo(55,35,15,75,35,110);
+ctx.bezierCurveTo(55,145,80,120,96,96);
+ctx.bezierCurveTo(112,72,137,47,157,82);
+ctx.bezierCurveTo(177,117,137,157,96,96);
+ctx.stroke();
+
+function downloadIcon() {
+ const link = document.createElement("a");
+ link.download = "icon-192.png";
+ link.href = canvas.toDataURL("image/png");
+ link.click();
+}
+</script>
+</body>
+</html>
