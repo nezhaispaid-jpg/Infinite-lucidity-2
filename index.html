@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11100d">
+<meta name="description" content="A daily practice for clarity and personal growth.">
+<title>Infinite Lucidity</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h2>✦ INFINITE <span>LUCIDITY</span></h2>
+</header>
+
+<main>
+  <section class="hero">
+    <p>THE DAILY PRACTICE</p>
+    <h1>Think clearly.<br><span>Live deliberately.</span></h1>
+    <p>Align your thoughts, words, and actions.</p>
+  </section>
+
+  <section class="panel">
+    <h2>01 — Daily Reflection</h2>
+    <p>What deserves your attention today?</p>
+    <textarea id="reflection" placeholder="Write your thoughts..."></textarea>
+    <button onclick="saveReflection()">Save Reflection</button>
+    <p id="saved"></p>
+  </section>
+
+  <section class="panel">
+    <h2>02 — Daily Habits</h2>
+    <label><input type="checkbox"> Reflect for five minutes</label>
+    <label><input type="checkbox"> Move with intention</label>
+    <label><input type="checkbox"> Learn something new</label>
+  </section>
+
+  <section class="panel">
+    <h2>03 — Mindset Challenge</h2>
+    <p>Pause before reacting. Choose your response.</p>
+  </section>
+
+  <section class="panel">
+    <h2>04 — Wisdom</h2>
+    <p>Knowing yourself is the beginning of wisdom.</p>
+  </section>
+</main>
+
+<script>
+function saveReflection() {
+  localStorage.setItem(
+    'infiniteReflection',
+    document.getElementById('reflection').value
+  );
+  document.getElementById('saved').textContent = 'Reflection saved!';
+}
+document.getElementById('reflection').value =
+  localStorage.getItem('infiniteReflection') || '';
+</script>
+</body>
+</html>
