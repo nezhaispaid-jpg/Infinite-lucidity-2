@@ -1,0 +1,21 @@
+
+{
+  "id": "./",
+  "name": "Infinite Lucidity",
+  "short_name": "Lucidity",
+  "description": "A personal growth platform blending philosophy, ancient wisdom, daily reflection, and habit building.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#11100d",
+  "theme_color": "#11100d",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
